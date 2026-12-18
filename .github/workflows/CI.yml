@@ -13,7 +13,7 @@ jobs:
         node-version: 24
         cache: 'npm'
     - name: Setup project
-      uses: bpmn-io/actions/setup@6928f512c00b28d1fb5332f4c651a6819905db88 # latest
+      uses: bpmn-io/actions/setup@cffb0ce023b74defd440e53f22e30083c2e44c07 # latest
     - name: Install dependencies
       run: npm ci
     - name: Build
